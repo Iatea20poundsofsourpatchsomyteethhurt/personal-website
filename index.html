@@ -4,27 +4,37 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Anthony Zhou — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Anthony Zhou</h1>
-    <p class="tagline">Sectionals Soon 🙏 (sophomore me)</p>
-    <p class="tagline">Sectionals Achieved 10/24/2026</p>
-    <p class="tagline">Futures before Christmas so I can get a cool swim cap (junior me)</p>
+  <header class="masthead">
+    <div class="wrap">
+      <h1>Anthony Zhou</h1>
 
-    <nav>
-      <a href="https://thecampanile.org/staff_name/anthony-zhou/" target="_blank" rel="noopener">Campanile Bio Page</a>
-      <a href="#resume">Resume</a>
-      <a href="#reflections">Reflections</a>
-    </nav>
+      <ol class="splits">
+        <li class="done">Sectionals Soon 🙏 (sophomore me)</li>
+        <li class="achieved">Sectionals Achieved 10/24/2026</li>
+        <li class="next">Futures before Christmas so I can get a cool swim cap (junior me)</li>
+      </ol>
+
+      <nav>
+        <a href="https://thecampanile.org/staff_name/anthony-zhou/" target="_blank" rel="noopener">Campanile Bio Page</a>
+        <a href="#resume">Resume</a>
+        <a href="#reflections">Reflections 2025</a>
+        <a href="#reflections-December-2026">Reflections December 2026</a>
+      </nav>
+    </div>
+    <div class="lane-rope" aria-hidden="true"></div>
   </header>
 
-  <main>
+  <main class="wrap">
     <section id="resume">
       <h2>Resume</h2>
-      <embed src="JournalismResume.pdf" type="application/pdf" width="100%" height="800px">
-      <p class="JournalismResume-fallback">
+      <embed class="pdf pdf-tall" src="JournalismResume.pdf#view=FitH" type="application/pdf" width="100%" height="800px">
+      <p class="pdf-fallback">
         If for some reason the resume does not show:
         <a href="JournalismResume.pdf" target="_blank" rel="noopener">Open it in a new tab</a>
         or
@@ -37,35 +47,35 @@
 
       <div class="small-reflections">
         <article>
-          <h3>Reflection 1</h3>
-          <embed src="MinorReflectionDesign.pdf" type="application/pdf" width="100%" height="400px">
-          <p class="pdf-fallback"><a href="MinorReflectionDesign.pdf" target="_blank" rel="noopener">Open</a> &middot; <a href="MinorReflectionDesign.pdf" download>Download</a></p>
+          <h3><span class="lane">1</span>Design</h3>
+          <embed class="pdf" src="MinorReflectionDesign.pdf#view=FitH&toolbar=0&navpanes=0" type="application/pdf" width="100%" height="400px">
+          <p class="pdf-links"><a href="MinorReflectionDesign.pdf" target="_blank" rel="noopener">Open in new tab</a><a href="MinorReflectionDesign.pdf" download>Download</a></p>
         </article>
         <article>
-          <h3>Reflection 2</h3>
-          <embed src="MinorReflectionPhotojournalism.pdf" type="application/pdf" width="100%" height="400px">
-          <p class="pdf-fallback"><a href="MinorReflectionPhotojournalism.pdf" target="_blank" rel="noopener">Open</a> &middot; <a href="MinorReflectionPhotojournalism.pdf" download>Download</a></p>
+          <h3><span class="lane">2</span>Photojournalism</h3>
+          <embed class="pdf" src="MinorReflectionPhotojournalism.pdf#view=FitH&toolbar=0&navpanes=0" type="application/pdf" width="100%" height="400px">
+          <p class="pdf-links"><a href="MinorReflectionPhotojournalism.pdf" target="_blank" rel="noopener">Open in new tab</a><a href="MinorReflectionPhotojournalism.pdf" download>Download</a></p>
         </article>
         <article>
-          <h3>Reflection 3</h3>
-          <embed src="MinorReflectionWritingReporting.pdf" type="application/pdf" width="100%" height="400px">
-          <p class="pdf-fallback"><a href="MinorReflectionWritingReporting.pdf" target="_blank" rel="noopener">Open</a> &middot; <a href="MinorReflectionWritingReporting.pdf" download>Download</a></p>
+          <h3><span class="lane">3</span>Writing &amp; Reporting</h3>
+          <embed class="pdf" src="MinorReflectionWritingReporting.pdf#view=FitH&toolbar=0&navpanes=0" type="application/pdf" width="100%" height="400px">
+          <p class="pdf-links"><a href="MinorReflectionWritingReporting.pdf" target="_blank" rel="noopener">Open in new tab</a><a href="MinorReflectionWritingReporting.pdf" download>Download</a></p>
         </article>
         <article>
-          <h3>Reflection 4</h3>
-          <embed src="MinorReflectionMarketingAudienceEngagement.pdf" type="application/pdf" width="100%" height="400px">
-          <p class="pdf-fallback"><a href="MinorReflectionMarketingAudienceEngagement.pdf" target="_blank" rel="noopener">Open</a> &middot; <a href="MinorReflectionMarketingAudienceEngagement.pdf" download>Download</a></p>
+          <h3><span class="lane">4</span>Marketing &amp; Audience Engagement</h3>
+          <embed class="pdf" src="MinorReflectionMarketingAudienceEngagement.pdf#view=FitH&toolbar=0&navpanes=0" type="application/pdf" width="100%" height="400px">
+          <p class="pdf-links"><a href="MinorReflectionMarketingAudienceEngagement.pdf" target="_blank" rel="noopener">Open in new tab</a><a href="MinorReflectionMarketingAudienceEngagement.pdf" download>Download</a></p>
         </article>
         <article>
-          <h3>Reflection 5</h3>
-          <embed src="MinorReflectionLawEthicsNewsLiteracy.pdf" type="application/pdf" width="100%" height="400px">
-          <p class="pdf-fallback"><a href="MinorReflectionLawEthicsNewsLiteracy.pdf" target="_blank" rel="noopener">Open</a> &middot; <a href="MinorReflectionLawEthicsNewsLiteracy.pdf" download>Download</a></p>
+          <h3><span class="lane">5</span>Law, Ethics &amp; News Literacy</h3>
+          <embed class="pdf" src="MinorReflectionLawEthicsNewsLiteracy.pdf#view=FitH&toolbar=0&navpanes=0" type="application/pdf" width="100%" height="400px">
+          <p class="pdf-links"><a href="MinorReflectionLawEthicsNewsLiteracy.pdf" target="_blank" rel="noopener">Open in new tab</a><a href="MinorReflectionLawEthicsNewsLiteracy.pdf" download>Download</a></p>
         </article>
       </div>
 
-      <article id="major-reflection">
+      <article class="major-reflection" id="major-reflection">
         <h3>Major Reflection</h3>
-        <embed src="JournalismMajorReflection.pdf" type="application/pdf" width="100%" height="800px">
+        <embed class="pdf pdf-tall" src="JournalismMajorReflection.pdf#view=FitH" type="application/pdf" width="100%" height="800px">
         <p class="pdf-fallback">
           Can't see the PDF above?
           <a href="JournalismMajorReflection.pdf" target="_blank" rel="noopener">Open it in a new tab</a>
@@ -80,35 +90,35 @@
 
       <div class="small-reflections">
         <article>
-          <h3>Reflection 1</h3>
-          <embed src="PhotojournalismDecember2026.pdf" type="application/pdf" width="100%" height="400px">
-          <p class="pdf-fallback"><a href="PhotojournalismDecember2026.pdf" target="_blank" rel="noopener">Open</a> &middot; <a href="PhotojournalismDecember2026.pdf" download>Download</a></p>
+          <h3><span class="lane">1</span>Photojournalism</h3>
+          <embed class="pdf" src="PhotojournalismDecember2026.pdf#view=FitH&toolbar=0&navpanes=0" type="application/pdf" width="100%" height="400px">
+          <p class="pdf-links"><a href="PhotojournalismDecember2026.pdf" target="_blank" rel="noopener">Open in new tab</a><a href="PhotojournalismDecember2026.pdf" download>Download</a></p>
         </article>
         <article>
-          <h3>Reflection 2</h3>
-          <embed src="CommitmentToDiversityDecember2026.pdf" type="application/pdf" width="100%" height="400px">
-          <p class="pdf-fallback"><a href="CommitmentToDiversityDecember2026.pdf" target="_blank" rel="noopener">Open</a> &middot; <a href="CommitmentToDiversityDecember2026.pdf" download>Download</a></p>
+          <h3><span class="lane">2</span>Commitment to Diversity</h3>
+          <embed class="pdf" src="CommitmentToDiversityDecember2026.pdf#view=FitH&toolbar=0&navpanes=0" type="application/pdf" width="100%" height="400px">
+          <p class="pdf-links"><a href="CommitmentToDiversityDecember2026.pdf" target="_blank" rel="noopener">Open in new tab</a><a href="CommitmentToDiversityDecember2026.pdf" download>Download</a></p>
         </article>
         <article>
-          <h3>Reflection 3</h3>
-          <embed src="WebAndSocialMediaDecember2026.pdf" type="application/pdf" width="100%" height="400px">
-          <p class="pdf-fallback"><a href="WebAndSocialMediaDecember2026.pdf" target="_blank" rel="noopener">Open</a> &middot; <a href="WebAndSocialMediaDecember2026.pdf" download>Download</a></p>
+          <h3><span class="lane">3</span>Web &amp; Social Media</h3>
+          <embed class="pdf" src="WebAndSocialMediaDecember2026.pdf#view=FitH&toolbar=0&navpanes=0" type="application/pdf" width="100%" height="400px">
+          <p class="pdf-links"><a href="WebAndSocialMediaDecember2026.pdf" target="_blank" rel="noopener">Open in new tab</a><a href="WebAndSocialMediaDecember2026.pdf" download>Download</a></p>
         </article>
         <article>
-          <h3>Reflection 4</h3>
-          <embed src="WritingAndReportingDecember2026.pdf" type="application/pdf" width="100%" height="400px">
-          <p class="pdf-fallback"><a href="WritingAndReportingDecember2026.pdf" target="_blank" rel="noopener">Open</a> &middot; <a href="WritingAndReportingDecember2026.pdf" download>Download</a></p>
+          <h3><span class="lane">4</span>Writing &amp; Reporting</h3>
+          <embed class="pdf" src="WritingAndReportingDecember2026.pdf#view=FitH&toolbar=0&navpanes=0" type="application/pdf" width="100%" height="400px">
+          <p class="pdf-links"><a href="WritingAndReportingDecember2026.pdf" target="_blank" rel="noopener">Open in new tab</a><a href="WritingAndReportingDecember2026.pdf" download>Download</a></p>
         </article>
         <article>
-          <h3>Reflection 5</h3>
-          <embed src="MarketingAndAudienceEngagementDecember2026.pdf" type="application/pdf" width="100%" height="400px">
-          <p class="pdf-fallback"><a href="MarketingAndAudienceEngagementDecember2026.pdf" target="_blank" rel="noopener">Open</a> &middot; <a href="MarketingAndAudienceEngagementDecember2026.pdf" download>Download</a></p>
+          <h3><span class="lane">5</span>Marketing &amp; Audience Engagement</h3>
+          <embed class="pdf" src="MarketingAndAudienceEngagementDecember2026.pdf#view=FitH&toolbar=0&navpanes=0" type="application/pdf" width="100%" height="400px">
+          <p class="pdf-links"><a href="MarketingAndAudienceEngagementDecember2026.pdf" target="_blank" rel="noopener">Open in new tab</a><a href="MarketingAndAudienceEngagementDecember2026.pdf" download>Download</a></p>
         </article>
       </div>
 
-      <article id="major-reflection-December-2026">
+      <article class="major-reflection" id="major-reflection-December-2026">
         <h3>Major Reflection</h3>
-        <embed src="JournalismMajorReflection.pdf" type="application/pdf" width="100%" height="800px">
+        <embed class="pdf pdf-tall" src="JournalismMajorReflection.pdf#view=FitH" type="application/pdf" width="100%" height="800px">
         <p class="pdf-fallback">
           Can't see the PDF above?
           <a href="JournalismMajorReflection.pdf" target="_blank" rel="noopener">Open it in a new tab</a>
@@ -116,12 +126,13 @@
           <a href="JournalismMajorReflection.pdf" download>download the PDF</a>.
         </p>
       </article>
-    </section>    
-    
+    </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 Anthony Zhou</p>
+    <div class="wrap">
+      <p>&copy; 2026 Anthony Zhou</p>
+    </div>
   </footer>
 </body>
 </html>
